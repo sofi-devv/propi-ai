@@ -1,0 +1,7 @@
+{
+  "name": "Real Estate AI Connect",
+  "description": "A high-performance landing page for AI-powered real estate workflows featuring custom generative wave animations and sleek Manrope typography.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
